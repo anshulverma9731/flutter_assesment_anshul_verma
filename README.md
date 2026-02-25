@@ -148,7 +148,7 @@ lib/
 # ⚙️ Installation Instructions
 
 ## Step 1: Clone Repository
-  git clone <repository-link>
+  git clone https://github.com/anshulverma9731/flutter_assesment_anshul_verma.git
 
 ## Step 2: Install Dependencies
 
@@ -174,7 +174,11 @@ APK file included in submission package.
 ---
 
 # 🎥 Screenshots / Demo
+for apk download :- https://drive.google.com/file/d/1NHssrhozO3P2183_EkZpApkLi4vpaNGi/view?usp=sharing
 
+for video :- https://drive.google.com/file/d/1eZFl5s9Uzaty1ckMmia4gIN34KQ2-KVg/view?usp=sharing
+
+for screenshot :- https://drive.google.com/drive/folders/1HhZQ5IbscN4T8rJwV3gcE3yHbmuJu2bc?usp=sharing
 
 
 ---
